@@ -1,4 +1,6 @@
-# finance.henrypye.xyz
+# Finance Dashboard
+
+> This app is no longer hosted. Clone it and run it yourself.
 
 Personal finance dashboard for tracking accounts, debts, crypto holdings, budgets, and more. Multi-user with per-user data isolation. Built with Next.js 16, TypeScript, and Supabase.
 
